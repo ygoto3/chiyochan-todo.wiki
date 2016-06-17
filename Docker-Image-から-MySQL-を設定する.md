@@ -67,3 +67,10 @@ mysql を抜けて create_tables の SQL を流し込む
 $ cd /var/schema
 $ mysql -u root < ./create_tables.sql
 ```
+
+コンテナから抜けてコミットする
+---
+
+```
+$ docker commit todo-mysql todo-mysql:20160617
+```
